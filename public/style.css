@@ -1,0 +1,45 @@
+.traffic-light {
+    width: 90px;
+    background: #333;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.lamp {
+    width: 60px;
+    height: 60px;
+    background-color: #444;
+    border-radius: 50%;
+    margin: 10px auto;
+    opacity: 0.3;
+    transition: 0.3s;
+}
+
+.lamp.active {
+    opacity: 1;
+}
+
+#lamp-merah.active {
+    background-color: red;
+}
+
+#lamp-kuning.active {
+    background-color: yellow;
+}
+
+#lamp-hijau.active {
+    background-color: #00cc33;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
